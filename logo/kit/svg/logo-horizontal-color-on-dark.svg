@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1026 256"><title>Photo Grid logo</title><g transform="translate(-10,-10)"><g fill="#FFFFFF"><path d="M44,32 H114 A6,6 0 0 1 120,38 V84.73 A44,44 0 0 0 84.73,120 H38 A6,6 0 0 1 32,114 V44 A12,12 0 0 1 44,32 Z"/><path d="M44,32 H114 A6,6 0 0 1 120,38 V84.73 A44,44 0 0 0 84.73,120 H38 A6,6 0 0 1 32,114 V44 A12,12 0 0 1 44,32 Z" transform="matrix(-1 0 0 1 256 0)"/><path d="M44,32 H114 A6,6 0 0 1 120,38 V84.73 A44,44 0 0 0 84.73,120 H38 A6,6 0 0 1 32,114 V44 A12,12 0 0 1 44,32 Z" transform="matrix(1 0 0 -1 0 256)"/></g><path fill="#22D3EE" d="M44,32 H114 A6,6 0 0 1 120,38 V84.73 A44,44 0 0 0 84.73,120 H38 A6,6 0 0 1 32,114 V44 A12,12 0 0 1 44,32 Z" transform="translate(276,276) rotate(180)"/></g><g transform="translate(282,8) scale(.8)"><g fill="none" stroke="#FFFFFF" stroke-width="20" stroke-linecap="round" stroke-linejoin="round">
+<g><path d="M10,110 V230"/><circle cx="50" cy="150" r="40"/></g>
+<g transform="translate(116,0)"><path d="M10,70 V190 M10,150 A40,40 0 0 1 90,150 V190"/></g>
+<g transform="translate(232,0)"><circle cx="50" cy="150" r="40"/></g>
+<g transform="translate(349,0)"><path d="M25,75 V190 M5,110 H55"/></g>
+<g transform="translate(426,0)"><circle cx="50" cy="150" r="40"/></g>
+<g transform="translate(570,0)"><circle cx="50" cy="150" r="40"/><path d="M90,110 V200 A40,40 0 0 1 15.36,220"/></g>
+<g transform="translate(686,0)"><path d="M10,110 V190 M10,150 A40,40 0 0 1 50,110"/></g>
+<g transform="translate(764,0)"><path d="M10,115 V190"/></g>
+<g transform="translate(800,0)"><circle cx="50" cy="150" r="40"/><path d="M90,70 V190"/></g>
+</g><circle cx="774" cy="76" r="13" fill="#FFFFFF"/></g></svg>
